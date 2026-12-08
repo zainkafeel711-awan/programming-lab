@@ -1,1 +1,160 @@
+# 💻 Programming Fundamentals (PF) Lab Tasks
 
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Language-C++-blue?style=for-the-badge&logo=cplusplus](https://img.shields.io/badge/Language-C++-blue?style=for-the-badge\&logo=cplusplus)" />
+&#x20; \<img src="[https://img.shields.io/badge/IDE-Dev--C++-orange?style=for-the-badge](https://img.shields.io/badge/IDE-Dev--C++-orange?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Compiler-MinGW--GCC-green?style=for-the-badge](https://img.shields.io/badge/Compiler-MinGW--GCC-green?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Level-Beginner-success?style=for-the-badge](https://img.shields.io/badge/Level-Beginner-success?style=for-the-badge)" />
+\</p>
+
+## 🌟 About This Repository
+
+Welcome to my **Programming Fundamentals (PF) Lab Tasks** repository!
+
+This repository contains my university practical lab assignments developed using the **C++ programming language** in **Dev-C++ IDE**.
+
+The main purpose of these tasks is to improve my programming knowledge, understand basic C++ concepts, explore memory allocation, and develop debugging skills.
+
+---
+
+## 📚 Lab Tasks Overview
+
+### 🟢 Task 01: Student Record Card
+
+**Description:**
+
+Developed a Student Record Card program in C++ using Dev-C++. This program takes basic student information as input and displays it in a well-organized record card format.
+
+**Features:**
+
+- Student Name
+- Roll Number
+- CGPA
+- SECTION
+- University Information
+
+**Concepts Learned:**
+
+- Variables and Data Types
+- Input and Output (`cin` and `cout`)
+- Basic C++ Syntax
+- Output Formatting
+
+---
+
+### 🔵 Task 02: Memory Size of C++ Data Types
+
+**Description:**
+
+Created a C++ program to identify the memory size occupied by different data types using the `sizeof()` operator.
+
+**Data Types and Their Typical Memory Sizes:**
+
+| Data Type       |     Memory Size    |
+| :-------------- | :----------------: |
+| `char`          |       1 Byte       |
+| `bool`          |       1 Byte       |
+| `short int`     |       2 Bytes      |
+| `int`           |       4 Bytes      |
+| `long int`      |   4 Bytes (MinGW)  |
+| `long long int` |       8 Bytes      |
+| `float`         |       4 Bytes      |
+| `double`        |       8 Bytes      |
+| `long double`   | Compiler-dependent |
+
+**Concepts Learned:**
+
+- C++ Data Types
+- Memory Allocation
+- `sizeof()` Operator
+- Memory Usage
+
+> 💡 **Note:** These are typical sizes for Dev-C++ using MinGW GCC. Actual sizes may vary depending on the compiler and system architecture.
+
+---
+
+### 🟠 Task 03: Fixing Five Bugs in C++
+
+**Description:**
+
+Practiced debugging by identifying and correcting five different programming errors in C++ using Dev-C++.
+
+**Bugs Fixed:**
+
+1. Syntax Errors
+2. Missing Semicolons
+3. Variable Declaration Errors
+4. Input/Output Statement Errors
+5. Logical Errors
+
+**Concepts Learned:**
+
+- Error Identification
+- Debugging Techniques
+- Syntax Correction
+- Program Compilation
+- Problem Solving
+
+---
+
+## 🛠️ Tools & Technologies
+
+| Tool      | Purpose                            |
+| :-------- | :--------------------------------- |
+| C++       | Programming Language               |
+| Dev-C++   | Integrated Development Environment |
+| MinGW GCC | C++ Compiler                       |
+| Windows   | Operating System                   |
+| GitHub    | Code Hosting & Version Control     |
+
+---
+
+## 🎯 Learning Outcomes
+
+Through these practical assignments, I learned how to:
+
+- Create a basic Student Record Card using C++.
+- Understand different C++ data types.
+- Calculate memory sizes using `sizeof()`.
+- Identify and correct common programming errors.
+- Compile and execute programs in Dev-C++.
+- Improve logical thinking and programming skills.
+
+---
+
+## 📂 Repository Structure
+
+```text
+PF-Programming-Lab-Tasks/
+│
+├── README.md
+│
+├── Task-01-Student-Record-Card/
+│   └── main.cpp
+│
+├── Task-02-Memory-Size-Data-Types/
+│   └── main.cpp
+│
+└── Task-03-Fixing-Five-Bugs/
+    ├── Bug-01.cpp
+    ├── Bug-02.cpp
+    ├── Bug-03.cpp
+    ├── Bug-04.cpp
+    └── Bug-05.cpp
+```
+
+---
+
+## 👨‍💻 Author
+
+**Programming Fundamentals Student**
+
+🎓 Software Engineering
+💻 Learning C++ Programming
+🚀 Exploring Programming and Problem Solving
+
+---
+
+\<p align="center">   \<b>⭐ Thank you for visiting my repository! ⭐\</b> \</p>
+
+\<p align="center">   \<i>Keep Learning | Keep Coding | Keep Improving\</i> \</p>
